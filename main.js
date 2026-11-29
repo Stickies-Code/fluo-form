@@ -65,10 +65,10 @@
         nombre: rform.elements.nombre.value.trim(),
         apellidos: '',
         telefono: rform.elements.telefono.value.trim(),
-        empresa: 'Instagram: ' + rform.elements.redes.value.trim() + ' · Formato: ' + (rform.querySelector('input[name=formato]:checked') || {}).value,
+        empresa: 'Instagram: ' + rform.elements.redes.value.trim() + ' · Quiere: ' + (rform.querySelector('input[name=formato]:checked') || {}).value,
         privacidad: true,
       };
-      data._subject = 'Nueva petición de reunión · flu–o';
+      data._subject = 'Nueva petición · cómo quedaría mi empresa · flu–o';
       if (!CONTACT.supabaseUrl || !CONTACT.supabaseAnonKey) {
         const body = `Nombre: ${data.nombre}%0D%0AContacto: ${data.telefono}%0D%0A${encodeURIComponent(data.empresa)}`;
         window.location.href = `mailto:${CONTACT.email}?subject=${encodeURIComponent(data._subject)}&body=${body}`;
@@ -91,7 +91,7 @@
         if (!r.ok) throw new Error('send');
         window.location.href = '/gracias';
       } catch (err) {
-        btn.disabled = false; btn.querySelector('.rbtn-t').textContent = 'Contáctame';
+        btn.disabled = false; btn.querySelector('.rbtn-t').textContent = 'Quiero ver cómo quedaría';
         msg.className = 'rmsg err';
         msg.textContent = 'No se ha podido enviar. Escríbenos a ' + CONTACT.email;
       }
