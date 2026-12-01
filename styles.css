@@ -786,7 +786,7 @@ body{font-size:18.5px}
 .h-time span{font-size:15px;font-weight:500;color:#2E3410}
 .timesave{background:var(--green);color:var(--black);padding:clamp(80px,11vw,150px) 0;position:relative}
 .timesave .ts-eyebrow{color:#3B4410}
-.ts-title{font-family:var(--display);font-weight:700;font-size:clamp(40px,6.2vw,88px);line-height:1;letter-spacing:-.04em;margin:0 0 28px;max-width:17ch}
+.ts-title{font-family:var(--display);font-weight:700;font-size:clamp(40px,6.2vw,88px);line-height:1;letter-spacing:-.04em;margin:0 0 28px;max-width:21ch}
 .ts-title em{color:var(--black);background:linear-gradient(transparent 62%,rgba(14,14,16,.16) 62%)}
 .ts-lead{font-size:clamp(19px,1.8vw,24px);line-height:1.45;color:#26290F;max-width:54ch;margin:0 0 clamp(44px,6vw,72px)}
 .ts-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
