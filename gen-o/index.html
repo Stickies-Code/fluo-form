@@ -617,7 +617,7 @@ footer .logo{color:#F4F1EC;font-size:24px}
     <span class="eyebrow">Contacto</span>
     <h2>Hablamos 10 minutos y te decimos si encajas.</h2>
     <p class="lead">Sin compromiso. Si no somos lo que buscas, te lo decimos claro.</p>
-    <a class="mail" href="mailto:fluoequipos@gmail.com?subject=gen%E2%80%93o%20%C2%B7%20Quiero%20informaci%C3%B3n">fluoequipos@gmail.com</a>
+    <a class="mail" href="mailto:bcervera@heyfluo.es?subject=gen%E2%80%93o%20%C2%B7%20Quiero%20informaci%C3%B3n">bcervera@heyfluo.es</a>
   </div>
   <form class="rv" id="f" novalidate>
     <div class="two">
@@ -639,7 +639,7 @@ footer .logo{color:#F4F1EC;font-size:24px}
 <a class="btn float-cta" id="floatCta" href="#contacto">Contáctanos <span class="arr">→</span></a>
 <footer><div class="wrap">
   <a class="logo" href="#" aria-label="gen–o">gen<span class="bar"></span>o</a>
-  <span>Redes sociales para empresas · Valencia · fluoequipos@gmail.com</span>
+  <span>Redes sociales para empresas · Valencia · bcervera@heyfluo.es</span>
 </div></footer>
 
 <script src="/vendor/gsap.min.js"></script>
@@ -650,7 +650,7 @@ document.getElementById('f').addEventListener('submit',e=>{
   e.preventDefault();const f=e.target;
   if(!f.nombre.value.trim()||!f.empresa.value.trim()){(f.nombre.value.trim()?f.empresa:f.nombre).focus();return}
   const body=`Nombre: ${f.nombre.value}\nEmpresa: ${f.empresa.value}\nTeléfono: ${f.tel.value}\nInstagram: ${f.ig.value}\n\n${f.msg.value}`;
-  location.href='mailto:fluoequipos@gmail.com?subject='+encodeURIComponent('gen–o · Pedir plaza · '+f.empresa.value)+'&body='+encodeURIComponent(body);
+  location.href='mailto:bcervera@heyfluo.es?subject='+encodeURIComponent('gen–o · Pedir plaza · '+f.empresa.value)+'&body='+encodeURIComponent(body);
   document.getElementById('ok').style.display='block';
 });
 

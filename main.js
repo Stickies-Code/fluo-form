@@ -15,7 +15,7 @@
 
   // Datos de contacto: rellenar cuando estén listos
   const CONTACT = {
-    email: 'fluoequipos@gmail.com',
+    email: 'bcervera@heyfluo.es',
     // Formulario «Solicita tu plaza» → tabla «solicitudes» de Supabase (solo inserción, protegida con RLS)
     supabaseUrl: 'https://jakaqszmgachfgeitnfq.supabase.co',
     supabaseAnonKey: 'sb_publishable_N4xtiZERqIdGK-CxETzRew_H1ztsXjb',
