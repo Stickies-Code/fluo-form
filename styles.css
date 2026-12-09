@@ -945,3 +945,10 @@ body{font-size:18.5px}
 .h-social-sm .h-icons img{width:22px;height:22px}
 .h-social-sm .h-social-txt{font-size:14px}
 @media (max-width:900px){.h-social-sm{flex-direction:row;align-items:center}.h-social-sm .h-icons img{width:20px;height:20px}}
+/* Precios: una sola opción */
+.plans-1{grid-template-columns:minmax(0,680px);justify-content:center}
+.plans-1 + .guar,.formats .plans-1 ~ .guar{max-width:680px;margin-left:auto;margin-right:auto}
+.formats .plans-1 ~ .plans-note{text-align:center}
+.bento .b-wide3{grid-column:span 3}
+@media (max-width:1020px){.bento .b-wide3{grid-column:span 2}}
+@media (max-width:600px){.bento .b-wide3{grid-column:auto}}
