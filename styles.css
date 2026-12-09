@@ -939,3 +939,9 @@ body{font-size:18.5px}
 .hero-title .line{white-space:nowrap}
 @media (max-width:900px){.hero-title .line{white-space:normal}}
 @media (max-width:900px){.hero-grid{grid-template-columns:1fr}.hero-title{font-size:clamp(42px,11.8vw,76px)}}
+/* iconos de redes, pequeños bajo los botones */
+.h-social-sm{gap:10px;margin:0}
+.h-social-sm .h-icons{gap:6px}
+.h-social-sm .h-icons img{width:22px;height:22px}
+.h-social-sm .h-social-txt{font-size:14px}
+@media (max-width:900px){.h-social-sm{flex-direction:row;align-items:center}.h-social-sm .h-icons img{width:20px;height:20px}}
