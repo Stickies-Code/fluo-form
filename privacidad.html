@@ -6,6 +6,8 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});
+  try{if(localStorage.getItem('fluo_cookies')==='si')gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'});}catch(e){}
   gtag('js', new Date());
 </script>
 <meta charset="utf-8">
@@ -29,6 +31,11 @@
 .legal h2{font-family:var(--display);font-size:22px;letter-spacing:-.02em;margin:40px 0 10px}
 .legal p,.legal li{color:#D9D9DE;font-size:16.5px;line-height:1.6}
 .legal ul{padding-left:20px}
+.legal table{width:100%;border-collapse:collapse;margin:14px 0;font-size:15px}
+.legal th,.legal td{text-align:left;padding:10px 12px;border-bottom:1px solid #2A2A2E;color:#D9D9DE;vertical-align:top}
+.legal th{color:#8A8B92;font-weight:600;font-size:13px;text-transform:uppercase;letter-spacing:.06em}
+.legal .tw{overflow-x:auto}
+.legal button.ck{margin-top:8px;font:600 15px inherit;padding:12px 20px;border-radius:999px;border:1px solid #3A3A40;background:transparent;color:#F2F2F4;cursor:pointer}
 .legal a{color:var(--green)}
 .legal .upd{color:var(--mute);font-size:14px}
 </style>
@@ -37,35 +44,40 @@
 </head>
 <body>
 <header class="nav" style="transform:none">
-  <a href="index.html" class="nav-logo" aria-label="flu–o, inicio">flu<span class="pill"></span>o</a>
-  <a href="index.html#reserva" class="btn btn-sm btn-green">Revisión gratis</a>
+  <a href="/" class="nav-logo" aria-label="flu–o, inicio">flu<span class="pill"></span>o</a>
+  <a href="/#reserva" class="btn btn-sm btn-green">Contáctame</a>
 </header>
 <main class="legal">
   <h1>Política de privacidad</h1>
-  <p class="upd">Última actualización: noviembre de 2026</p>
-
+  <p class="upd">Última actualización: 9 de diciembre de 2026</p>
   <h2>Quién trata tus datos</h2>
-  <p>Borja Cervera, responsable de flu–o (formación con IA para empresas), Valencia. Contacto: <a href="mailto:bcervera@heyfluo.es">bcervera@heyfluo.es</a>.</p>
-
-  <h2>Qué datos recogemos</h2>
-  <p>Los que nos das en el formulario «Solicita tu plaza»: nombre, apellidos, teléfono y, si quieres, el nombre de tu empresa.</p>
-
-  <h2>Para qué los usamos</h2>
-  <p>Solo para ponernos en contacto contigo e enviarte la revisión de tus redes e informarte sobre nuestros servicios de formación. No los usamos para nada más ni los vendemos.</p>
-
-  <h2>Base legal</h2>
-  <p>Tu consentimiento, que nos das al marcar la casilla del formulario. Puedes retirarlo cuando quieras.</p>
-
-  <h2>Cuánto tiempo los guardamos</h2>
-  <p>Hasta 12 meses desde tu solicitud, o hasta que nos pidas que los borremos.</p>
-
-  <h2>Con quién los compartimos</h2>
-  <p>Con nadie, salvo el proveedor técnico que recibe el formulario y lo guarda por nosotros, que actúa como encargado del tratamiento y solo los trata siguiendo nuestras instrucciones.</p>
-
+  <p>Borja Cervera de Tomás (nombre comercial: flu–o) · NIF 48691382Z · Calle Mayor 141, puerta 2, 46940 Manises (Valencia) · <a href="mailto:bcervera@heyfluo.es">bcervera@heyfluo.es</a></p>
+  <h2>Qué datos tratamos y para qué</h2>
+  <div class="tw"><table>
+  <tr><th>Para qué</th><th>Datos</th><th>Base legal</th><th>Cuánto tiempo</th></tr>
+  <tr><td>Responder a quien nos escribe por el formulario o por correo y enviar propuestas</td><td>Nombre, teléfono o correo, usuario de Instagram de la empresa y lo que nos cuentes</td><td>Tu consentimiento al enviar el formulario y medidas precontractuales (art. 6.1.a y 6.1.b RGPD)</td><td>Hasta 2 años desde el último contacto, salvo que pidas antes que los borremos</td></tr>
+  <tr><td>Dar acceso a flu–o Studio</td><td>Correo de trabajo, empresa, rol y registros de acceso</td><td>Ejecución del contrato (art. 6.1.b)</td><td>Mientras el cliente tenga la licencia y hasta 6 meses después</td></tr>
+  <tr><td>Facturación y obligaciones legales</td><td>Datos de facturación de la empresa</td><td>Obligación legal (art. 6.1.c)</td><td>Los plazos de la normativa fiscal y mercantil (hasta 6 años)</td></tr>
+  <tr><td>Comunicaciones comerciales a clientes</td><td>Correo de trabajo</td><td>Interés legítimo (art. 21.2 LSSI)</td><td>Hasta que te des de baja</td></tr>
+  <tr><td>Medir nuestros anuncios en la web</td><td>Datos de navegación a través de cookies de Google</td><td>Tu consentimiento en el aviso de cookies</td><td>Lo que indica la <a href="/cookies">política de cookies</a></td></tr>
+  </table></div>
+  <h2>Contenido que sube cada empresa a flu–o Studio</h2>
+  <p>Los logos, fotos, vídeos y textos de una empresa cliente los trata flu–o por cuenta de esa empresa, como encargado del tratamiento, según el contrato que firman las partes. Si en ese contenido aparecen personas, es la empresa cliente quien debe tener su consentimiento.</p>
+  <h2>Proveedores que tratan datos por cuenta de flu–o</h2>
+  <div class="tw"><table>
+  <tr><th>Proveedor</th><th>Para qué</th><th>Dónde</th></tr>
+  <tr><td>Supabase Inc.</td><td>Formulario de contacto, base de datos, inicio de sesión y archivos</td><td>Servidores en Fráncfort (UE)</td></tr>
+  <tr><td>Vercel Inc.</td><td>Alojamiento de la web y de la aplicación, y estadísticas de visitas sin cookies</td><td>EE. UU.</td></tr>
+  <tr><td>Resend</td><td>Envío de los correos de acceso a flu–o Studio</td><td>Servidores en Irlanda (UE); empresa de EE. UU.</td></tr>
+  <tr><td>Anthropic PBC</td><td>Inteligencia artificial para redactar textos y planificaciones</td><td>EE. UU.</td></tr>
+  <tr><td>Google LLC</td><td>Inteligencia artificial para imágenes y vídeo (Gemini) y, si lo aceptas, medición de anuncios</td><td>EE. UU.</td></tr>
+  <tr><td>Microsoft</td><td>Correo electrónico de flu–o</td><td>UE / EE. UU.</td></tr>
+  </table></div>
+  <p>Cuando un proveedor está en EE. UU., la transferencia se ampara en el Marco de Privacidad de Datos UE-EE. UU. o en las cláusulas contractuales tipo de la Comisión Europea. No vendemos datos ni los cedemos a terceros, salvo obligación legal. Los contenidos de los clientes no se usan para entrenar modelos de inteligencia artificial.</p>
   <h2>Tus derechos</h2>
-  <p>Puedes pedir acceder a tus datos, corregirlos, borrarlos, limitar su uso u oponerte, escribiendo a <a href="mailto:bcervera@heyfluo.es">bcervera@heyfluo.es</a>. Si crees que no hemos tratado bien tus datos, puedes reclamar ante la Agencia Española de Protección de Datos (<a href="https://www.aepd.es" target="_blank" rel="noopener">aepd.es</a>).</p>
-
-  <p style="margin-top:48px"><a href="index.html">← Volver a la web</a></p>
+  <p>Puedes pedir acceso, rectificación, supresión, oposición, limitación y portabilidad, y retirar tu consentimiento, escribiendo a <a href="mailto:bcervera@heyfluo.es">bcervera@heyfluo.es</a>. Si no quedas conforme, puedes reclamar ante la Agencia Española de Protección de Datos (<a href="https://www.aepd.es" target="_blank" rel="noopener">aepd.es</a>).</p>
+  <p style="margin-top:48px"><a href="/">← Volver a la web</a> · <a href="/aviso-legal">Aviso legal</a> · <a href="/privacidad">Privacidad</a> · <a href="/cookies">Cookies</a></p>
 </main>
+<script src="/cookies.js" defer></script>
 </body>
 </html>

@@ -6,6 +6,8 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});
+  try{if(localStorage.getItem('fluo_cookies')==='si')gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'});}catch(e){}
   gtag('js', new Date());
 </script>
 <meta charset="utf-8">
@@ -89,5 +91,6 @@
 <nav class="related" aria-label="Artículos relacionados"><p class="kicker">Sigue leyendo</p><a href="/blog/como-hacer-reels-con-ia">Cómo hacer Reels con IA para tu empresa, paso a paso</a><a href="/blog/video-con-ia-para-empresas">Vídeo con IA para empresas: qué se puede hacer hoy (y qué no)</a><a href="/blog/ideas-de-reels-para-empresas-industriales">20 ideas de Reels para empresas industriales</a></nav>
 </main>
 <footer><div class="in"><span>flu–o (Fluo) · Sistemas de IA para empresas · Valencia</span><span><a href="/blog">Blog</a> · <a href="/formacion-ia-empresas-valencia">Valencia</a> · <a href="/redes-sociales-empresas-industriales">Empresas industriales</a> · <a href="mailto:bcervera@heyfluo.es">bcervera@heyfluo.es</a></span></div></footer>
+<script src="/cookies.js" defer></script>
 </body>
 </html>

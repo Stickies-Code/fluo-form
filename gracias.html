@@ -6,6 +6,8 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});
+  try{if(localStorage.getItem('fluo_cookies')==='si')gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'});}catch(e){}
   gtag('js', new Date());
 </script>
 <meta charset="utf-8">
@@ -43,5 +45,6 @@
   <p>Hemos recibido tu solicitud. Nos ponemos en contacto contigo en menos de 24 horas.</p>
   <a href="/" class="btn btn-green">Volver a la web</a>
 </main>
+<script src="/cookies.js" defer></script>
 </body>
 </html>
