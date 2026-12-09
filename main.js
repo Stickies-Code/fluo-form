@@ -28,6 +28,16 @@
   }
 
 
+  /* ---------- Menú Servicios ---------- */
+  const dd = document.querySelector('.nav-dd');
+  if (dd) {
+    const b = dd.querySelector('.nav-dd-btn');
+    b.addEventListener('click', (e) => { e.stopPropagation(); const o = dd.classList.toggle('open'); b.setAttribute('aria-expanded', o); });
+    document.addEventListener('click', () => { dd.classList.remove('open'); b.setAttribute('aria-expanded', 'false'); });
+    dd.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => dd.classList.remove('open')));
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') dd.classList.remove('open'); });
+  }
+
   /* ---------- Formulario «Solicita tu plaza» ---------- */
   const rform = document.getElementById('rform');
   if (rform) {
@@ -128,6 +138,7 @@
   gsap.set('.h-icons img', { opacity: 0, scale: 0.6, y: 24 });
   gsap.set(['.h-social-txt', '.hero-sub'], { opacity: 0, y: 18 });
   gsap.set('.h-final', { opacity: 0, y: 28 });
+  gsap.set('.hs', { opacity: 0, y: 40, scale: 0.97 });
   gsap.set('.h-blob', { opacity: 0, scale: 0.4, rotate: -40 });
   gsap.set('.hc, .hc-kicker, .hc-arrow, .hc-link', { opacity: 0, y: 40 });
   gsap.set('.post', { opacity: 0, scale: 0.85 });
@@ -163,13 +174,14 @@
     .to('.h-social-txt', { opacity: 1, y: 0, duration: 0.6 }, 1.05)
     .to('.hero-sub', { opacity: 1, y: 0, duration: 0.6 }, 1.15)
     .to('.h-final', { opacity: 1, y: 0, duration: 0.6 }, 1.3)
+    .to('.hs', { opacity: 1, y: 0, scale: 1, duration: 1, ease: 'expo.out' }, 0.75)
     .to('.hc-kicker, .hc, .hc-arrow, .hc-link', { opacity: 1, y: 0, duration: 0.8, stagger: 0.14 }, 0.7)
     .to('.post', { opacity: 1, scale: 1, duration: 0.4, stagger: 0.04 }, 1.3)
     .to(countObj, { v: 128, duration: 0.8, ease: 'power2.out', onUpdate: () => { if (counter) counter.textContent = Math.round(countObj.v); } }, 1.3)
     .to('.toast', { opacity: 1, scale: 1, y: 0, filter: 'blur(0px)', duration: 0.5, stagger: 0.15 }, 1.6);
 
   let shown = false;
-  const showHero = () => { if (!shown) { shown = true; intro.progress(1); reveal.timeScale(1).play(); } };
+  const showHero = () => { if (!shown) { shown = true; intro.progress(1); reveal.timeScale(1).play(); window.dispatchEvent(new Event('fluo:hero')); } };
   const hideHero = () => { if (shown) { shown = false; reveal.timeScale(1.6).reverse(); } };
 
   ScrollTrigger.create({
@@ -190,7 +202,7 @@
   });
 
   /* ---------- NAV sobre secciones claras ---------- */
-  qa('.how, .incl, .faq').forEach((sec) => {
+  qa('.sw, .how, .incl, .svc, .faq').forEach((sec) => {
     ScrollTrigger.create({ trigger: sec, start: 'top 36px', end: 'bottom 36px', toggleClass: { targets: nav, className: 'on-light' } });
   });
 

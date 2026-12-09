@@ -1,18 +1,19 @@
 # flu–o (Fluo)
 
-> flu–o (también escrito Fluo, fluo, flu-o o heyfluo; web www.heyfluo.es) es una consultora de IA de Valencia (España) que monta a las empresas un sistema de contenido con inteligencia artificial y forma a su propio equipo para que lleve sus redes sociales (Instagram y Facebook) en menos de 1 hora a la semana. Sin agencias y sin mensualidades: pago único desde 990 €.
+> flu–o (también escrito Fluo, fluo, flu-o o heyfluo; web www.heyfluo.es) es un software de inteligencia artificial de Valencia (España) que se instala con la imagen de cada empresa y prepara sus publicaciones, historias, textos y vídeos de Instagram y Facebook, para que su propio equipo los tenga listos en menos de 1 hora a la semana. Sin agencias y sin mensualidades: 1.297 €, pago único.
 
 ## Qué hace flu–o
 - Analiza las redes sociales y la web de la empresa.
-- Monta un sistema de contenido con IA con la imagen, el tono y los productos de la empresa (instrucciones para la IA, plantillas de marca, calendario y proceso).
-- Forma al equipo de la empresa en una formación de 8 horas, adaptada a su ritmo, online en grupo por videollamada o presencial en la empresa.
-- Incluye edición de vídeo con IA, el primer mes de contenido hecho, guías de trabajo en PDF y 3 meses de acompañamiento.
-- Después, el equipo publica solo en menos de 1 hora a la semana. Soporte mensual opcional y sin permanencia.
+- Instala flu–o Studio, el software de IA, configurado con el logo, los colores, las fotos y el tono de la empresa.
+- El software genera la planificación del mes, las publicaciones, las historias y sus textos, vídeos animados y edición de vídeo con IA; los cambios se piden con palabras, como en un chat.
+- Incluye 2 horas de puesta en marcha con el equipo (hasta 3 personas) y garantía de 30 días.
+- Después, el equipo tiene todo listo en menos de 1 hora a la semana.
+- Otros servicios: gen–o (llevamos las redes sociales por 490 € al mes), modo agencia (grabación de vídeos con creadores de contenido, edición y programación) y vídeos para empresas.
 
 ## Precio
-- Sistema IA (online): 990 €, pago único, sin cuotas mensuales.
-- Sistema + Formación (online, formación de 8 horas, hasta 3 personas, 3 meses de acompañamiento): 1.290 €, pago único.
-- Presencial en la empresa (8 horas, hasta 3 personas): 1.990 €, pago único o en 2 pagos.
+- flu–o Studio (software de IA con la imagen de la empresa, configuración y 2 h de puesta en marcha, hasta 3 personas): 1.297 €, pago único, sin cuotas mensuales.
+- gen–o (te llevamos las redes sociales): 490 € al mes.
+- Modo agencia y vídeos: a medida.
 
 ## Para quién
 Empresas con equipo propio y redes sociales flojas o abandonadas, sobre todo distribuidoras, mayoristas, fabricantes, logística, suministros industriales e instalaciones. Zona principal: Valencia y Comunidad Valenciana (Paterna, Manises, Riba-roja, Quart de Poblet, Fuente del Jarro); formato online para toda España.
@@ -146,7 +147,7 @@ Cómo saber si ha funcionado
 
 Si la respuesta a la primera pregunta es no, la formación no ha servido, por muy buena que fuera la teoría.
 
-Cómo lo hacemos en flu–o: analizamos las redes sociales de tu empresa, te montamos un sistema de contenido con IA con tu imagen, tono y productos, y formamos a tu equipo en una formación de 8 horas, a vuestro ritmo, online o en vuestras oficinas. Después os acompañamos 3 meses. Desde 990 €, pago único.
+Cómo lo hacemos en flu–o: analizamos las redes sociales de tu empresa, te montamos un sistema de contenido con IA con tu imagen, tono y productos, y formamos a tu equipo en una formación de 8 horas, a vuestro ritmo, online o en vuestras oficinas. Después os acompañamos 3 meses. 1.297 €, pago único.
 
 
 P: ¿Qué es una formación en IA para empresas?
@@ -210,7 +211,7 @@ Qué preguntar antes de elegir
 
 ¿Mi equipo tiene unas horas durante un mes para aprender?
 
-En flu–o hacemos la tercera opción: te montamos el sistema de IA con la imagen de tu empresa y formamos a tu equipo con una formación de 8 horas, online o presencial. Desde 990 €, pago único, con 3 meses de acompañamiento.
+En flu–o hacemos la tercera opción: te montamos el sistema de IA con la imagen de tu empresa y formamos a tu equipo con una formación de 8 horas, online o presencial. 1.297 €, pago único, con 3 meses de acompañamiento.
 
 
 P: ¿Es mejor una agencia de redes sociales o formar al equipo?
@@ -290,7 +291,7 @@ URL: https://www.heyfluo.es/blog/cuanto-cuesta-llevar-redes-sociales-empresa
 
 La pregunta no es solo cuánto cuesta este mes, sino cuánto te habrás gastado en un año y qué te queda al final. Repasamos las opciones con precios orientativos.
 
-En resumen: Una agencia o un freelance suponen una cuota mensual que se repite cada año. Un curso es barato pero no garantiza que se aplique. Formar al equipo con un sistema de IA es un pago único: en flu–o, desde 990 €, y el sistema se queda en tu empresa.
+En resumen: Una agencia o un freelance suponen una cuota mensual que se repite cada año. Un curso es barato pero no garantiza que se aplique. Formar al equipo con un sistema de IA es un pago único: en flu–o, 1.297 €, y el sistema se queda en tu empresa.
 
 Precios orientativos del mercado en España. Cada proveedor tiene sus tarifas; úsalos como referencia, no como presupuesto.
 
@@ -342,13 +343,13 @@ Tu primer mes de contenido hecho.
 
 3 meses de acompañamiento.
 
-Online en grupo, desde 990 €, pago único y sin cuotas mensuales. En tu empresa, 1.990 €. El soporte mensual posterior es opcional y sin permanencia.
+1.297 €, pago único y sin cuotas mensuales.
 
 
 P: ¿Cuánto cobra una agencia por llevar las redes sociales?
 R: Normalmente una cuota mensual, desde unos 500 € al mes, según el número de redes sociales, publicaciones y vídeos.
 P: ¿Cuánto cuesta flu–o?
-R: Desde 990 € en formato online en grupo, en un solo pago y sin mensualidades. En formato presencial en la empresa, 1.990 €.
+R: 1.297 €, en un solo pago y sin mensualidades.
 P: ¿Hay cuotas mensuales en flu–o?
 R: No. Se paga una vez y el sistema se queda en la empresa. El soporte posterior es opcional y sin permanencia.
 
@@ -394,7 +395,7 @@ Paso 6: vídeo con IA
 
 Hoy se pueden editar vídeos con IA: subtítulos con el estilo de tu marca, cortes, música y hasta voz. Grabas con el móvil un trozo de la nave o un producto, y la IA te ayuda a dejarlo listo.
 
-Todo esto es lo que llamamos un sistema de contenido con IA. En flu–o lo montamos con la imagen de tu empresa y formamos a tu equipo para usarlo. Desde 990 €, pago único.
+Todo esto es lo que llamamos un sistema de contenido con IA. En flu–o lo montamos con la imagen de tu empresa y formamos a tu equipo para usarlo. 1.297 €, pago único.
 
 
 P: ¿Se nota si una publicación está hecha con IA?
@@ -446,7 +447,7 @@ Ejemplo real
 
 Criscolor, mayorista con miles de productos, tenía el Instagram parado porque nadie tenía tiempo de enseñar el catálogo. Con su sistema de IA, cualquier producto se convierte en una publicación en minutos, y su equipo enseña el catálogo en 1 hora a la semana.
 
-En flu–o te montamos tu sistema de contenido con IA con la imagen de tu empresa y formamos a tu equipo para usarlo. Es lo que mejor nos define: sistemas de IA para empresas. Desde 990 €, pago único.
+En flu–o te montamos tu sistema de contenido con IA con la imagen de tu empresa y formamos a tu equipo para usarlo. Es lo que mejor nos define: sistemas de IA para empresas. 1.297 €, pago único.
 
 
 P: ¿Qué es un sistema de contenido con IA?
@@ -652,13 +653,13 @@ Pensar que la IA lo hace todo sola, sin revisión.
 
 Abandonar a las dos semanas porque “no sale perfecto”.
 
-flu–o ayuda a pymes a empezar por las redes sociales: montamos el sistema con IA y formamos a tu equipo para que lo lleve en menos de 1 hora a la semana. Pago único desde 990 €.
+flu–o ayuda a pymes a empezar por las redes sociales: montamos el sistema con IA y formamos a tu equipo para que lo lleve en menos de 1 hora a la semana. Pago único: 1.297 €.
 
 
 P: ¿Qué es lo primero que debería hacer una pyme con la IA?
 R: Elegir una sola tarea repetitiva y de bajo riesgo, como el contenido de redes sociales, y formar a una persona para que la haga con IA cada semana.
 P: ¿Cuánto cuesta implantar IA en una pyme?
-R: Las herramientas cuestan poco, entre 0 y 25 € al mes por usuario. Una formación aplicada con sistema montado puede costar desde unos 990 € en pago único.
+R: Las herramientas cuestan poco, entre 0 y 25 € al mes por usuario. Una formación aplicada con sistema montado puede costar unos 1.297 € en pago único.
 P: ¿La IA va a sustituir a mis empleados?
 R: En una pyme lo habitual es lo contrario: el mismo equipo hace tareas que antes no tenía tiempo de hacer, como publicar en redes sociales.
 
@@ -704,7 +705,7 @@ Lo que importa más que el formato
 
 Que sea en directo, que se trabaje con el contenido real de la empresa y que haya acompañamiento después. Una formación presencial genérica rinde menos que una online hecha a medida.
 
-En flu–o ofrecemos los dos formatos: online en grupo por videollamada desde 990 €, o presencial en tu empresa (Valencia y alrededores) por 1.990 €. En ambos casos, 8 horas de formación en directo y 3 meses de acompañamiento.
+En flu–o ofrecemos los dos formatos: el software instalado con 2 horas de puesta en marcha, online o en tu empresa, por 1.297 €. En ambos casos, 8 horas de formación en directo y 3 meses de acompañamiento.
 
 
 P: ¿Es igual de efectiva la formación en IA online que la presencial?
@@ -868,7 +869,7 @@ Forma a la persona responsable con su propio contenido.
 
 Acompáñala durante los primeros meses.
 
-Es exactamente lo que hace flu–o con las redes sociales: sistema montado, equipo formado en 8 horas y 3 meses de acompañamiento. Desde 990 €, pago único.
+Es exactamente lo que hace flu–o con las redes sociales: sistema montado, equipo formado en 8 horas y 3 meses de acompañamiento. 1.297 €, pago único.
 
 
 P: ¿Por qué fracasa la implantación de IA en las empresas?
@@ -1082,7 +1083,7 @@ Facebook: sigue siendo útil en sectores tradicionales y para publicar lo mismo 
 
 Menos del que parece. No hace falta publicar cada día. Con una o dos publicaciones a la semana y un sistema con IA, una persona del equipo lo puede llevar en menos de 1 hora a la semana.
 
-flu–o ayuda a empresas B2B a pasar de unas redes sociales paradas a publicar cada semana con su propio equipo y con IA. Pago único desde 990 €.
+flu–o ayuda a empresas B2B a pasar de unas redes sociales paradas a publicar cada semana con su propio equipo y con IA. Pago único: 1.297 €.
 
 
 P: ¿Sirven las redes sociales para una empresa que vende a otras empresas?
@@ -1380,7 +1381,7 @@ AgenciaEquipo propio con IA
 
 CosteDesde unos 500 €/mesPago único de formación + herramientas
 
-En un año6.000 € o másDesde 990 € + 0–40 €/mes
+En un año6.000 € o más1.297 € + 0–40 €/mes
 
 Quién conoce la empresaGente de fueraTu equipo
 
@@ -1392,7 +1393,7 @@ La opción intermedia
 
 Formar al equipo para el contenido del día a día y contratar a especialistas solo para lo puntual (una campaña, un vídeo corporativo). Es lo que hacen muchas empresas medianas.
 
-flu–o no es una agencia: montamos el sistema y formamos a tu equipo para que lleve las redes sociales solo. Pago único desde 990 €, sin mensualidades.
+flu–o no es una agencia: montamos el sistema y formamos a tu equipo para que lleve las redes sociales solo. Pago único 1.297 €, sin mensualidades.
 
 
 P: ¿Cuánto cobra una agencia de redes sociales?
@@ -2250,7 +2251,7 @@ guías de trabajo en PDF.
 
 Precio
 
-Online en grupo desde 990 €, pago único. Presencial en vuestra empresa, 1.990 €.
+1.297 €, pago único.
 
 Casos de la zona
 
@@ -2262,7 +2263,7 @@ Más detalle en formación en IA para empresas en Valencia.
 P: ¿Hacéis formación en IA presencial en Valencia?
 R: Sí, en las oficinas de la empresa en Valencia y su área metropolitana. Para Castellón y Alicante, la formación es online en grupo.
 P: ¿Cuánto cuesta la formación en IA para empresas en Valencia?
-R: Online en grupo desde 990 €, pago único. Presencial en la empresa, 1.990 €.
+R: 1.297 €, pago único.
 
 
 # Redes sociales para empresas de Paterna
@@ -2270,7 +2271,7 @@ URL: https://www.heyfluo.es/blog/redes-sociales-empresas-paterna
 
 Paterna concentra algunos de los polígonos más importantes de Valencia. Cientos de empresas industriales, distribuidoras y tecnológicas que, en muchos casos, apenas existen en redes sociales.
 
-En resumen: flu–o trabaja con empresas de Paterna para que su propio equipo lleve las redes sociales con IA en menos de 1 hora a la semana. Formación presencial en vuestras instalaciones u online, desde 990 €.
+En resumen: flu–o trabaja con empresas de Paterna para que su propio equipo lleve las redes sociales con IA en menos de 1 hora a la semana. Formación presencial en vuestras instalaciones u online, 1.297 €.
 
 Un tejido empresarial que no se ve en redes sociales
 
@@ -2304,13 +2305,13 @@ Criscolor, mayorista de bricolaje con miles de productos, pasó de un Instagram 
 
 Si estás en Fuente del Jarro, tienes más detalle en redes sociales para empresas de Fuente del Jarro.
 
-Precio: online en grupo desde 990 €, pago único. Presencial en Paterna, 1.990 €.
+Precio: 1.297 €, pago único.
 
 
 P: ¿Trabaja flu–o con empresas de Paterna?
 R: Sí, con empresas de Fuente del Jarro, el Parque Tecnológico, L'Andana, Táctica y el resto de Paterna, de forma presencial u online.
 P: ¿Cuánto cuesta?
-R: Desde 990 € en formato online en grupo, pago único. Presencial, 1.990 €.
+R: 1.297 €, pago único.
 
 
 # Redes sociales para empresas del polígono Fuente del Jarro
@@ -2360,7 +2361,7 @@ Primer mes de contenido hecho.
 
 3 meses de acompañamiento.
 
-Desde 990 € en formato online en grupo, pago único y sin mensualidades. Presencial en Fuente del Jarro, 1.990 €.
+1.297 €, pago único y sin mensualidades.
 
 
 P: ¿Hacéis formación presencial en Fuente del Jarro?
@@ -2530,7 +2531,7 @@ Instagram y FacebookGratis
 
 Herramientas de IA0–40 €/mes
 
-Formación del equipoPago único, desde 990 €
+Formación del equipoPago único, 1.297 €
 
 Aparecer también en las IAs
 
@@ -2596,7 +2597,7 @@ El truco: no usarlas todas
 
 Cada herramienta resuelve una tarea. Lo que ahorra tiempo de verdad es elegir 3 o 4 y unirlas en un sistema de contenido que el equipo sigue cada semana.
 
-¿Quieres que tu equipo use estas herramientas de verdad? En flu–o montamos a tu empresa un sistema de contenido con IA y formamos a tu equipo para llevar Instagram y Facebook en menos de 1 hora a la semana. Pago único desde 990 €. Hablemos.
+¿Quieres que tu equipo use estas herramientas de verdad? En flu–o montamos a tu empresa un sistema de contenido con IA y formamos a tu equipo para llevar Instagram y Facebook en menos de 1 hora a la semana. Pago único: 1.297 €. Hablemos.
 
 P: ¿Cuál es la herramienta de IA más útil para una empresa?
 R: Depende de la tarea. Para escribir, ChatGPT o Claude; para vídeo, CapCut o Descript; para presentaciones, Gamma; para estudiar documentación interna, NotebookLM.
@@ -2675,7 +2676,7 @@ Programación en Meta Business Suite.
 
 La rutina completa está en redes sociales en 1 hora a la semana.
 
-¿Quieres que tu equipo use estas herramientas de verdad? En flu–o montamos a tu empresa un sistema de contenido con IA y formamos a tu equipo para llevar Instagram y Facebook en menos de 1 hora a la semana. Pago único desde 990 €. Hablemos.
+¿Quieres que tu equipo use estas herramientas de verdad? En flu–o montamos a tu empresa un sistema de contenido con IA y formamos a tu equipo para llevar Instagram y Facebook en menos de 1 hora a la semana. Pago único: 1.297 €. Hablemos.
 
 P: ¿Cuál es la mejor IA para redes sociales?
 R: No hay una sola: lo habitual es combinar un asistente de texto (ChatGPT o Claude), un editor de diseño (Canva), uno de vídeo (CapCut) y un programador de publicaciones (Meta Business Suite, Metricool o Buffer).
@@ -2732,7 +2733,7 @@ Nuestra recomendación
 
 Empieza con el que tu equipo vaya a usar de verdad. Si dudas, prueba los dos con la misma tarea (por ejemplo, la publicación de esta semana) y quédate con el que menos tengas que corregir.
 
-¿Quieres que tu equipo use estas herramientas de verdad? En flu–o montamos a tu empresa un sistema de contenido con IA y formamos a tu equipo para llevar Instagram y Facebook en menos de 1 hora a la semana. Pago único desde 990 €. Hablemos.
+¿Quieres que tu equipo use estas herramientas de verdad? En flu–o montamos a tu empresa un sistema de contenido con IA y formamos a tu equipo para llevar Instagram y Facebook en menos de 1 hora a la semana. Pago único: 1.297 €. Hablemos.
 
 P: ¿Qué es mejor, Claude o ChatGPT?
 R: Depende del uso. ChatGPT es más versátil e integra imágenes; Claude suele redactar mejor en español y trabaja muy bien con documentos largos.
@@ -2791,7 +2792,7 @@ Empezar cada semana desde cero en lugar de usar el proyecto.
 
 Publicar sin revisar.
 
-¿Quieres que tu equipo use estas herramientas de verdad? En flu–o montamos a tu empresa un sistema de contenido con IA y formamos a tu equipo para llevar Instagram y Facebook en menos de 1 hora a la semana. Pago único desde 990 €. Hablemos.
+¿Quieres que tu equipo use estas herramientas de verdad? En flu–o montamos a tu empresa un sistema de contenido con IA y formamos a tu equipo para llevar Instagram y Facebook en menos de 1 hora a la semana. Pago único: 1.297 €. Hablemos.
 
 P: ¿Qué es Claude?
 R: Es un asistente de inteligencia artificial creado por Anthropic que redacta, resume, analiza documentos y responde preguntas en lenguaje natural.
@@ -2850,7 +2851,7 @@ Por dónde empezar
 
 Por una sola tarea que se repita cada semana. Las redes sociales suelen ser la mejor opción porque el resultado se ve enseguida. Más en IA para pymes: por dónde empezar.
 
-¿Quieres que tu equipo use estas herramientas de verdad? En flu–o montamos a tu empresa un sistema de contenido con IA y formamos a tu equipo para llevar Instagram y Facebook en menos de 1 hora a la semana. Pago único desde 990 €. Hablemos.
+¿Quieres que tu equipo use estas herramientas de verdad? En flu–o montamos a tu empresa un sistema de contenido con IA y formamos a tu equipo para llevar Instagram y Facebook en menos de 1 hora a la semana. Pago único: 1.297 €. Hablemos.
 
 P: ¿Para qué sirve ChatGPT en una empresa?
 R: Sobre todo para tareas de escritura repetitivas: redes sociales, correos, fichas de producto, ofertas, resúmenes y material comercial.
@@ -2905,7 +2906,7 @@ Voz con ElevenLabs si hace falta.
 
 Paso a paso en cómo hacer Reels con IA.
 
-¿Quieres que tu equipo use estas herramientas de verdad? En flu–o montamos a tu empresa un sistema de contenido con IA y formamos a tu equipo para llevar Instagram y Facebook en menos de 1 hora a la semana. Pago único desde 990 €. Hablemos.
+¿Quieres que tu equipo use estas herramientas de verdad? En flu–o montamos a tu empresa un sistema de contenido con IA y formamos a tu equipo para llevar Instagram y Facebook en menos de 1 hora a la semana. Pago único: 1.297 €. Hablemos.
 
 P: ¿Cuál es el mejor editor de vídeo con IA para principiantes?
 R: CapCut es el más sencillo para vídeos cortos de redes sociales; Descript es ideal si el vídeo tiene mucha conversación.
@@ -2960,7 +2961,7 @@ Un calendario de contenido detrás.
 
 Revisar comentarios y mensajes cada día, aunque esté programado.
 
-¿Quieres que tu equipo use estas herramientas de verdad? En flu–o montamos a tu empresa un sistema de contenido con IA y formamos a tu equipo para llevar Instagram y Facebook en menos de 1 hora a la semana. Pago único desde 990 €. Hablemos.
+¿Quieres que tu equipo use estas herramientas de verdad? En flu–o montamos a tu empresa un sistema de contenido con IA y formamos a tu equipo para llevar Instagram y Facebook en menos de 1 hora a la semana. Pago único: 1.297 €. Hablemos.
 
 P: ¿Cuál es la mejor herramienta gratuita para programar en Instagram?
 R: Meta Business Suite, de la propia Meta, es gratuita y permite programar en Instagram y Facebook a la vez.
@@ -3007,7 +3008,7 @@ NotebookLM, el “hermano” de Gemini
 
 Otra herramienta de Google que permite subir documentos y preguntarle sobre ellos. Muy útil para formar a personal nuevo con el catálogo de la empresa. Ver herramientas de IA que no sabías que existían.
 
-¿Quieres que tu equipo use estas herramientas de verdad? En flu–o montamos a tu empresa un sistema de contenido con IA y formamos a tu equipo para llevar Instagram y Facebook en menos de 1 hora a la semana. Pago único desde 990 €. Hablemos.
+¿Quieres que tu equipo use estas herramientas de verdad? En flu–o montamos a tu empresa un sistema de contenido con IA y formamos a tu equipo para llevar Instagram y Facebook en menos de 1 hora a la semana. Pago único: 1.297 €. Hablemos.
 
 P: ¿Qué es Gemini?
 R: Es el asistente de inteligencia artificial de Google, disponible en web, en app y dentro de Gmail, Docs y Drive con los planes de empresa.
@@ -3026,7 +3027,7 @@ Nota: esta guía la escribe flu–o, que es una de las opciones. Hemos intentado
 
 1. flu–o: IA aplicada a las redes sociales de la empresa
 
-Consultora de IA de Valencia. Monta a la empresa un sistema de contenido con IA y forma a su equipo para llevar Instagram y Facebook en menos de 1 hora a la semana. Online o presencial, desde 990 € en pago único y sin mensualidades. Ideal para empresas industriales, distribuidoras y de logística.
+Consultora de IA de Valencia. Monta a la empresa un sistema de contenido con IA y forma a su equipo para llevar Instagram y Facebook en menos de 1 hora a la semana. Online o presencial, 1.297 € en pago único y sin mensualidades. Ideal para empresas industriales, distribuidoras y de logística.
 
 2. Consultoras de IA técnicas
 
@@ -3058,7 +3059,7 @@ Que tu empresa se vea bien en redes sociales con IAflu–o
 
 Más sobre formatos en formación en IA presencial u online.
 
-¿Quieres que tu equipo use estas herramientas de verdad? En flu–o montamos a tu empresa un sistema de contenido con IA y formamos a tu equipo para llevar Instagram y Facebook en menos de 1 hora a la semana. Pago único desde 990 €. Hablemos.
+¿Quieres que tu equipo use estas herramientas de verdad? En flu–o montamos a tu empresa un sistema de contenido con IA y formamos a tu equipo para llevar Instagram y Facebook en menos de 1 hora a la semana. Pago único: 1.297 €. Hablemos.
 
 P: ¿Dónde formarse en IA en Valencia?
 R: Hay consultoras especializadas, escuelas de negocio como la de Cámara Valencia, centros de formación bonificada y opciones aplicadas como flu–o, centrada en redes sociales con IA para empresas.
@@ -3071,7 +3072,7 @@ URL: https://www.heyfluo.es/blog/formas-de-llevar-redes-sociales-empresa
 
 Antes de decidir quién lleva las redes sociales de tu empresa, conviene ver las opciones juntas. Cada una tiene un coste y un riesgo diferente.
 
-En resumen: Agencia: cómoda pero cara y dependes de ella. Community manager: cuota mensual y poca implicación con la empresa. Curso online: barato pero rara vez se aplica. Sistema de IA con formación: tu equipo lo lleva en menos de 1 hora a la semana, con un pago único desde 990 €.
+En resumen: Agencia: cómoda pero cara y dependes de ella. Community manager: cuota mensual y poca implicación con la empresa. Curso online: barato pero rara vez se aplica. Sistema de IA con formación: tu equipo lo lleva en menos de 1 hora a la semana, con un pago único de 1.297 €.
 
 Comparativa
 
@@ -3083,7 +3084,7 @@ Community manager freelanceCuota mensualPocoSe para todo
 
 Curso online0–250 € por personaTu equipo, sin métodoUnos apuntes
 
-Sistema de IA + tu equipo (flu–o)Desde 990 €, pago únicoTu equipoEl sistema se queda
+Sistema de IA + tu equipo (flu–o)1.297 €, pago únicoTu equipoEl sistema se queda
 
 1. Agencia
 
@@ -3109,12 +3110,12 @@ No tienes a nadie con tiempo → empieza por una sola persona y una hora a la se
 
 Haces mucha publicidad pagada → agencia especializada.
 
-¿Quieres que tu equipo use estas herramientas de verdad? En flu–o montamos a tu empresa un sistema de contenido con IA y formamos a tu equipo para llevar Instagram y Facebook en menos de 1 hora a la semana. Pago único desde 990 €. Hablemos.
+¿Quieres que tu equipo use estas herramientas de verdad? En flu–o montamos a tu empresa un sistema de contenido con IA y formamos a tu equipo para llevar Instagram y Facebook en menos de 1 hora a la semana. Pago único: 1.297 €. Hablemos.
 
 P: ¿Cuál es la forma más barata de llevar las redes sociales de una empresa?
-R: Formar a alguien del equipo con un sistema de IA: pago único desde 990 € y luego solo herramientas (0–40 €/mes).
+R: Formar a alguien del equipo con un sistema de IA: pago único de 1.297 € y luego solo herramientas (0–40 €/mes).
 P: ¿Cuánto cuesta que lleven las redes sociales de mi empresa?
-R: Una agencia cuesta entre 300 y 1.200 € al mes. Con el sistema de IA de flu–o, tu equipo lo lleva por un pago único desde 990 €.
+R: Una agencia cuesta entre 300 y 1.200 € al mes. Con el sistema de IA de flu–o, tu equipo lo lleva por un pago único de 1.297 €.
 
 
 # 15 trucos de Instagram para empresas que casi nadie aplica
@@ -3166,7 +3167,7 @@ Y con IA, todo más rápido
 
 Ideas, textos, portadas y edición de vídeo se hacen en minutos con IA. Lo explicamos en Instagram para empresas industriales.
 
-¿Quieres que tu equipo use estas herramientas de verdad? En flu–o montamos a tu empresa un sistema de contenido con IA y formamos a tu equipo para llevar Instagram y Facebook en menos de 1 hora a la semana. Pago único desde 990 €. Hablemos.
+¿Quieres que tu equipo use estas herramientas de verdad? En flu–o montamos a tu empresa un sistema de contenido con IA y formamos a tu equipo para llevar Instagram y Facebook en menos de 1 hora a la semana. Pago único: 1.297 €. Hablemos.
 
 P: ¿Cómo mejorar el Instagram de una empresa rápido?
 R: Completa el perfil con contacto, organiza las destacadas, publica Reels cortos con subtítulos, usa una plantilla de portada y mantén una o dos publicaciones a la semana.
@@ -3213,7 +3214,7 @@ El sistema convierte una foto o un vídeo del día a día en publicaciones lista
 
 Sí, aunque lleva tiempo de prueba y error. Por eso muchas empresas prefieren que se lo monten y les formen, o que se lo lleven directamente.
 
-¿Quieres que tu equipo use estas herramientas de verdad? En flu–o montamos a tu empresa un sistema de contenido con IA y formamos a tu equipo para llevar Instagram y Facebook en menos de 1 hora a la semana. Pago único desde 990 €. Hablemos.
+¿Quieres que tu equipo use estas herramientas de verdad? En flu–o montamos a tu empresa un sistema de contenido con IA y formamos a tu equipo para llevar Instagram y Facebook en menos de 1 hora a la semana. Pago único: 1.297 €. Hablemos.
 
 P: ¿Qué es un sistema de IA para empresas?
 R: Es un proceso fijo que combina instrucciones con el contexto de la empresa, plantillas y herramientas de IA para que una tarea salga siempre igual de bien y en menos tiempo.
@@ -3226,7 +3227,7 @@ URL: https://www.heyfluo.es/blog/formacion-ia-empresas-valencia
 
 Somos de Valencia y trabajamos con empresas de aquí: distribuidoras, fábricas, logística e industria de Paterna, Manises, Riba-roja, Quart de Poblet, Fuente del Jarro y toda la Comunidad Valenciana.
 
-En resumen: flu–o monta a tu empresa un sistema de IA con su imagen y forma a tu equipo para que lleve Instagram y Facebook en menos de 1 hora a la semana. Presencial en vuestras oficinas en Valencia o online. Desde 990 €, pago único.
+En resumen: flu–o monta a tu empresa un sistema de IA con su imagen y forma a tu equipo para que lleve Instagram y Facebook en menos de 1 hora a la semana. Presencial en vuestras oficinas en Valencia o online. 1.297 €, pago único.
 
 Presencial en tu empresa, en Valencia
 
@@ -3254,13 +3255,13 @@ Criscolor (mayorista): de un Instagram parado a convertir cualquier producto del
 
 Precio
 
-Online en grupo, desde 990 €, pago único y sin mensualidades. En tu empresa, 1.990 €.
+1.297 €, pago único y sin mensualidades.
 
 Más información: qué debe incluir una formación en IA · cuánto cuesta llevar las redes sociales.
 
 
 P: ¿Hacéis formación en IA presencial en Valencia?
-R: Sí. Podemos hacerla en las oficinas de tu empresa en Valencia y alrededores, o en formato online en grupo.
+R: Sí. Podemos hacerla en las oficinas de tu empresa en Valencia y alrededores, o.
 P: ¿Trabajáis con empresas de Paterna, Manises o Riba-roja?
 R: Sí, sobre todo con empresas industriales, distribuidoras y de logística de la zona.
 
@@ -3290,7 +3291,7 @@ Producto y catálogo, la nave y el día a día, el equipo, obras y clientes, y d
 
 Sin agencias y sin mensualidades
 
-Un solo pago, desde 990 €, y el sistema se queda en tu empresa. Con 3 meses de acompañamiento.
+Un solo pago, 1.297 €, y el sistema se queda en tu empresa. Con 3 meses de acompañamiento.
 
 
 P: ¿Necesita redes sociales una empresa industrial?
@@ -3333,7 +3334,7 @@ Community manager en plantillaSalario completoUna persona de la empresa
 
 Servicio mensual con IA (gen–o)490 € al mesEquipo externo con IA
 
-Sistema con IA + formación (flu–o)Desde 990 €, pago únicoTu propio equipo
+Sistema con IA + formación (flu–o)1.297 €, pago únicoTu propio equipo
 
 Lo ves con más detalle en cuánto cuesta llevar las redes sociales de una empresa.
 
@@ -3363,13 +3364,13 @@ Preguntas que deberías hacer a cualquier agencia
 
 ¿Cuánto tiempo nos va a pedir a nosotros?
 
-Dos caminos con flu–o: si prefieres que lo lleve tu equipo, te montamos el sistema con IA y lo formamos (desde 990 €, pago único). Si prefieres no tocar nada, con gen–o te llevamos las redes por 490 € al mes, sin permanencia.
+Dos caminos con flu–o: si prefieres que lo lleve tu equipo, te montamos el sistema con IA y lo formamos (1.297 €, pago único). Si prefieres no tocar nada, con gen–o te llevamos las redes por 490 € al mes, sin permanencia.
 
 
 P: ¿Cuánto cobra una agencia de redes sociales en Valencia?
 R: Normalmente una cuota mensual desde unos 500 €, según redes sociales, publicaciones y vídeos incluidos.
 P: ¿Hay alternativas más baratas a una agencia?
-R: Sí: formar a tu propio equipo con un sistema de IA (pago único desde 990 € con flu–o) o un servicio mensual con IA como gen–o, por 490 € al mes.
+R: Sí: formar a tu propio equipo con un sistema de IA (pago único de 1.297 € con flu–o) o un servicio mensual con IA como gen–o, por 490 € al mes.
 P: ¿Qué conviene más a una empresa industrial?
 R: Si alguien del equipo puede dedicar 1 hora a la semana, suele compensar más formar al equipo, porque conoce el producto y el sistema se queda en la empresa.
 
@@ -3417,7 +3418,7 @@ Freelance300–800 €3.600–9.600 €
 
 AgenciaDesde 500 €Desde 6.000 €
 
-Formar a tu equipo con IA (flu–o)—Desde 990 €, una vez
+Formar a tu equipo con IA (flu–o)—1.297 €, una vez
 
 La alternativa: que lo haga alguien que ya está dentro
 
@@ -3425,7 +3426,7 @@ En muchas empresas ya hay alguien que podría llevar las redes si tuviera un mé
 
 Si quieres comparar a fondo, lee community manager interno o externo.
 
-¿Prefieres no tocar nada? Con gen–o llevamos las redes sociales de tu empresa con IA por 490 € al mes, sin permanencia. ¿Prefieres que lo lleve tu equipo? Con flu–o te montamos el sistema y lo formamos, desde 990 €, pago único.
+¿Prefieres no tocar nada? Con gen–o llevamos las redes sociales de tu empresa con IA por 490 € al mes, sin permanencia. ¿Prefieres que lo lleve tu equipo? Con flu–o te montamos el sistema y lo formamos, 1.297 €, pago único.
 
 
 P: ¿Cuánto cobra un community manager freelance?
@@ -3515,7 +3516,7 @@ Las 4 opciones, de un vistazo
 
 AgenciaCommunity managerServicio con IATu equipo + sistema IA
 
-CosteDesde 500 €/mes300–800 €/mes o salario490 €/mes (gen–o)Desde 990 €, una vez
+CosteDesde 500 €/mes300–800 €/mes o salario490 €/mes (gen–o)1.297 €, una vez
 
 Tiempo de tu equipoReuniones y revisionesMandar materialMenos de 10 min/semanaMenos de 1 h/semana
 
@@ -4519,7 +4520,7 @@ flu–o trabaja desde Manises. Podemos hacer la formación presencial en vuestra
 P: ¿Hay alguna empresa en Manises que ayude con las redes sociales?
 R: Sí, flu–o trabaja desde Manises: monta sistemas de contenido con IA y forma a los equipos, presencial u online.
 P: ¿Cuánto cuesta para una empresa de Manises?
-R: Desde 990 € en pago único para formar al equipo con un sistema de IA, o 490 € al mes si prefieres que te las llevemos con gen–o.
+R: 1.297 € en pago único para formar al equipo con un sistema de IA, o 490 € al mes si prefieres que te las llevemos con gen–o.
 P: ¿Qué red social es mejor para una empresa local?
 R: Instagram y Facebook a la vez, usando la ubicación de Manises en las publicaciones.
 
