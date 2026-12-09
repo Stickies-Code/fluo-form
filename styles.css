@@ -935,5 +935,7 @@ body{font-size:18.5px}
 /* portada a dos columnas: texto + software en directo */
 .hero-grid{grid-template-columns:minmax(0,1.04fr) minmax(0,.96fr);column-gap:clamp(28px,4vw,72px);max-width:1360px}
 .hero-copy{max-width:none}
-.hero-title{font-size:clamp(52px,6.4vw,104px)}
+.hero-title{font-size:clamp(52px,5.8vw,94px)}
+.hero-title .line{white-space:nowrap}
+@media (max-width:900px){.hero-title .line{white-space:normal}}
 @media (max-width:900px){.hero-grid{grid-template-columns:1fr}.hero-title{font-size:clamp(42px,11.8vw,76px)}}
