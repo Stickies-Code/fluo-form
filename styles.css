@@ -952,3 +952,16 @@ body{font-size:18.5px}
 .bento .b-wide3{grid-column:span 3}
 @media (max-width:1020px){.bento .b-wide3{grid-column:span 2}}
 @media (max-width:600px){.bento .b-wide3{grid-column:auto}}
+/* Servicios en negro */
+.svc{background:var(--black);color:var(--white)}
+.svc .eyebrow{color:var(--mute)}
+.svc-lead{color:var(--mute)}
+.svc-card{background:#17171A;color:var(--white);border:1px solid #232328}
+.svc-card p{color:var(--mute)}
+.svc-card .svc-ico{background:var(--green);color:var(--black)}
+.svc-main{background:var(--green);color:var(--black);border-color:var(--green)}
+.svc-main p{color:#2B2F12}
+.svc-main .svc-more{color:var(--black)}
+.svc-main .svc-logo small{color:#3A3F18}
+.svc-main .svc-logo .pill{background:var(--black)}
+.svc-main .svc-tag{background:var(--black);color:var(--green)}

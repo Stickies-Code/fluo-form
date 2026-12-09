@@ -202,7 +202,7 @@
   });
 
   /* ---------- NAV sobre secciones claras ---------- */
-  qa('.sw, .how, .incl, .svc, .faq').forEach((sec) => {
+  qa('.sw, .how, .incl, .faq').forEach((sec) => {
     ScrollTrigger.create({ trigger: sec, start: 'top 36px', end: 'bottom 36px', toggleClass: { targets: nav, className: 'on-light' } });
   });
 
